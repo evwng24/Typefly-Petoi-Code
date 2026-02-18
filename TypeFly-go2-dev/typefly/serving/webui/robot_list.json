@@ -1,0 +1,10 @@
+[
+  {
+    "robot_id": "robot1",
+    "robot_type": "petoi",
+    "extra": {
+      "camera_url": "CAMERA_URL",
+      "ros": false
+    }
+  }
+]
